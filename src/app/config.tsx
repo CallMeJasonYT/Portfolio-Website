@@ -40,12 +40,12 @@ export const appConfig: AppConfig = {
 
   about: (
     <span>
-      A <b className="text-primary/90">{age} year old</b> web developer and
-      master’s student at CEID in Greece. I craft user-focused, interactive web
-      solutions with clean design, backed by{" "}
+      A <b className="text-primary/90">{age} year old</b> full-stack developer
+      and Computer Engineering graduate from Greece. I build user-focused web
+      applications with React, TypeScript, Java and Spring Boot, and I'm
+      currently working on Telekom projects at Accenture, backed by{" "}
       <b className="text-primary/90">{experience} years</b> of coding
-      experience. I’m driven to solve real-world problems and contribute to
-      meaningful projects.
+      experience.
     </span>
   ),
 
@@ -95,24 +95,32 @@ export const appConfig: AppConfig = {
         icon: "https://img.icons8.com/?size=100&id=50196&format=png&color=000000",
       },
       {
-        name: "MongoDB",
-        icon: "https://img.icons8.com/color/2x/mongo-db.png",
+        name: "Java",
+        icon: "https://img.icons8.com/color/2x/java-coffee-cup-logo.png",
       },
       {
-        name: "MySQL",
-        icon: "https://img.icons8.com/color/2x/mysql.png",
+        name: "Spring Boot",
+        icon: "https://img.icons8.com/color/2x/spring-logo.png",
+      },
+      {
+        name: "PHP",
+        icon: "https://img.icons8.com/color/2x/php.png",
       },
       {
         name: "PostgreSQL",
         icon: "https://img.icons8.com/?size=100&id=38561&format=png&color=000000",
       },
       {
-        name: "Apache Spark",
-        icon: "https://img.icons8.com/color/2x/apache-spark.png",
+        name: "MySQL",
+        icon: "https://img.icons8.com/color/2x/mysql.png",
       },
       {
-        name: "Apache Kafka",
-        icon: "https://img.icons8.com/?size=100&id=fOhLNqGJsUbJ&format=png&color=000000",
+        name: "MongoDB",
+        icon: "https://img.icons8.com/color/2x/mongo-db.png",
+      },
+      {
+        name: "Oracle DB",
+        icon: "https://img.icons8.com/color/2x/oracle-logo.png",
       },
     ],
 
@@ -137,7 +145,7 @@ export const appConfig: AppConfig = {
 
     Environment: [
       {
-        name: "Git",
+        name: "Git & GitHub",
         icon: "https://img.icons8.com/color/2x/git.png",
       },
       {
@@ -145,12 +153,12 @@ export const appConfig: AppConfig = {
         icon: "https://img.icons8.com/color/2x/docker.png",
       },
       {
-        name: "VS Code",
-        icon: "https://img.icons8.com/color/2x/visual-studio-code-2019.png",
+        name: "Kubernetes",
+        icon: "https://img.icons8.com/color/2x/kubernetes.png",
       },
       {
-        name: "npm",
-        icon: "https://img.icons8.com/color/2x/npm.png",
+        name: "Jenkins",
+        icon: "https://img.icons8.com/color/2x/jenkins.png",
       },
       {
         name: "Linux",
@@ -166,7 +174,8 @@ export const appConfig: AppConfig = {
         icon: "media/accenture.png",
         role: "Custom Software Engineering Associate",
         timeframe: "Nov. 2025 - Present",
-        description: "",
+        description:
+          "Contributed to Telekom software projects across the full lifecycle, including the COSMOTE Telekom to Telekom brand transition in Greece. Built frontend features with React and TypeScript, backend services with Java and Spring Boot, and maintained telekom.gr using JSP.",
       },
     ],
     Education: [
