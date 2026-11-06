@@ -172,8 +172,16 @@ export const appConfig: AppConfig = {
         institution: "Accenture",
         location: "Athens, Greece",
         icon: "media/accenture.png",
+        role: "Custom Software Engineering Analyst",
+        timeframe: "Nov. 2026 - Present",
+        description: "",
+      },
+      {
+        institution: "Accenture",
+        location: "Athens, Greece",
+        icon: "media/accenture.png",
         role: "Custom Software Engineering Associate",
-        timeframe: "Nov. 2025 - Present",
+        timeframe: "Nov. 2025 - Nov. 2026",
         description:
           "Contributed to Telekom software projects across the full lifecycle, including the COSMOTE Telekom to Telekom brand transition in Greece. Built frontend features with React and TypeScript, backend services with Java and Spring Boot, and maintained telekom.gr using JSP.",
       },
