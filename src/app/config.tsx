@@ -34,7 +34,7 @@ export const appConfig: AppConfig = {
       name: "Resume",
       icon: IconFileCv,
       tooltip: "Download my resume",
-      href: "/media/resume.pdf",
+      href: "/media/Iasonas Pavlopoulos CV.pdf",
     },
   },
 
